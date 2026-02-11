@@ -134,10 +134,13 @@ topsis decision_matrix.csv "0.25,0.25,0.20,0.15,0.15" "+,+,+,-,-" output.csv
 
 The results are supported using graphical analysis:
 
-- **TOPSIS Score Comparison** - Overall ranking visualization
+
+-*TOPSIS Score Comparison** - Overall ranking visualization
+- *<img width="790" height="490" alt="download" src="https://github.com/user-attachments/assets/20416955-b3e7-4664-a8ab-931d54b96425" />
 - **ROUGE Score Comparison** - Quality metrics across models
-- **Inference Time Comparison** - Computational efficiency analysis
-- **Criteria Weight Distribution** - Importance of each evaluation factor
+- <img width="790" height="490" alt="download" src="https://github.com/user-attachments/assets/68fade85-3a2e-4cdb-bd67-abdcf59ef362" />
+-**Inference Time Comparison** - Computational efficiency analysis
+-  <img width="790" height="490" alt="download" src="https://github.com/user-attachments/assets/a65c7af0-2c55-4260-9896-a74b78127326" />
 
 These visualizations clearly demonstrate the trade-offs between quality and computational efficiency.
 
